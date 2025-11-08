@@ -14,13 +14,13 @@ public partial class FendExtensionCommandsProvider : CommandProvider
 
     private readonly ListItem _listItem = new(new FendExtensionPage(settings))
     {
-        Title = "Fend",
+        Title = "fend",
          MoreCommands = [new CommandContextItem(((SettingsManager)settings).Settings.SettingsPage)],
     };
 
     public FendExtensionCommandsProvider()
     {
-        DisplayName = "Fend";
+        DisplayName = "fend";
         Icon = IconHelpers.FromRelativePath("Assets\\icon-500.png");
     }
 
