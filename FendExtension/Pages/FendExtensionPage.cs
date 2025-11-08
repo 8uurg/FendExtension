@@ -72,6 +72,13 @@ public sealed partial class FendExtensionPage : DynamicListPage
             result = "Error!";
         }
 
+        // Empty string usually indicates an incomplete expression, or something without output
+        // but providing the empty string sets the title to "Copy", which we wish to avoid.
+        if (result == "")
+        {
+            result = " ";
+        }
+
         lock (_resultsLock)
         {
             this._items.Clear();
