@@ -19,14 +19,14 @@ public sealed partial class FendExtensionPage : DynamicListPage
     private readonly List<ListItem> _items = [
         new ListItem(new NoOpCommand()) { 
             Title = "Waiting for input",
-            Icon = IconHelpers.FromRelativePath("Assets\\icon-500.png")
+            Icon = IconHelpers.FromRelativePath("Assets\\Icon500.png")
         }
     ];
     private readonly SettingsManager _settings;
 
     public FendExtensionPage(SettingsManager settings)
     {
-        Icon = IconHelpers.FromRelativePath("Assets\\icon-500.png");
+        Icon = IconHelpers.FromRelativePath("Assets\\Icon500.png");
         Title = "Fend";
         Name = "Open";
         _settings = settings;
