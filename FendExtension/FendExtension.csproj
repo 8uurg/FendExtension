@@ -16,6 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Content Include="Assets\Icon128.ico" />
     <Content Include="Assets\Icon128.png" />
     <Content Include="Assets\Icon500.png" />
   </ItemGroup>
@@ -65,6 +66,7 @@
 
     <!-- When publishing trimmed, make sure to treat trimming warnings as build errors -->
     <ILLinkTreatWarningsAsErrors>true</ILLinkTreatWarningsAsErrors>
+    <ApplicationIcon>Assets\Icon128.ico</ApplicationIcon>
 
   </PropertyGroup>
 
