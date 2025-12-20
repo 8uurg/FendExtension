@@ -8,6 +8,7 @@ using Microsoft.CommandPalette.Extensions.Toolkit;
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Text;
 using System.Threading;
 
 namespace FendExtension;
@@ -44,6 +45,7 @@ public sealed partial class FendExtensionPage : DynamicListPage
         processStartInfo.CreateNoWindow = true;
         processStartInfo.RedirectStandardOutput = true;
         processStartInfo.RedirectStandardInput = true;
+        processStartInfo.StandardOutputEncoding = Encoding.UTF8;
         processStartInfo.UseShellExecute = false;
         processStartInfo.FileName = _settings.GetFendPath();
 
